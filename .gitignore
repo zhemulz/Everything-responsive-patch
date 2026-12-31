@@ -1,0 +1,5 @@
+*.js
+*.mjs
+*.bak
+.tengye-responsive-1.7.1-backup/
+__pycache__/
